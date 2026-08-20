@@ -125,5 +125,5 @@ important topic
 
 
   1.delete the 2 smallest element of an arr and append the diff of them
-      
-      int 
+  2.sort arr using frequency of a element
+    
