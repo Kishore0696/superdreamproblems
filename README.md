@@ -74,3 +74,20 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
             return x%n + fun(x/n,n)
         }
     
+    even or odd  oddnum & 1 = 1 ; evennum & 1 = 0  
+        
+        fun(x,n){
+            if(n==0){
+                return 1
+            }
+            else if(n&1){
+                return x*fun(x*n,(n-1)/2)
+            }
+            else{
+                return fun(x*x,n/2)
+            }
+        }
+        fun(2,10)
+    this code is binary exponantion it gives the x^n here 2^10
+
+    ***femma theorem study***
