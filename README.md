@@ -91,3 +91,25 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
     this code is *binary exponantion* it gives the x^n here 2^10
 
     ***femma theorem study***
+
+    same but diff
+
+    fun(x,n){
+        if(x==0){
+            return 1
+        }
+        return gun(x,f(x,n-1))
+    }
+    gun(x,n){
+        if(n==0){
+            return 0
+        }
+        return x+gun(x,n-1)
+    }
+
+recursion are used in 
+    1.trees 
+    2.sorting
+    3.back tracking
+    4.graph
+    5.linked list
