@@ -113,3 +113,17 @@ recursion are used in
     3.back tracking
     4.graph
     5.linked list
+
+4) *ARRAYS*
+important topic
+ 1.arrays
+ 2.priority queue/heap
+ 3.sliding window
+ 4.tree
+ 5.hashing
+ 6.two pointer
+
+
+  1.delete the 2 smallest element of an arr and append the diff of them
+      
+      int 
