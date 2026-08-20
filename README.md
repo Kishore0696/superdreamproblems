@@ -19,4 +19,37 @@ ncr = (n-r+1/r) * ncr-1
 
 logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
 
-3) 
+3) recursion function
+  x! = x*(x-1)!                             fib(n)
+  fact(x)                                       if n==0 
+    if x==0 || x==1                                 return 0
+        return 1                                if n==1
+    return x*fact(x-1)                              return 1
+                                                return fib(n-1)+fib(n-2)
+
+        tracking recursion:
+         1.use recursion tree
+         2.memory stack is used in recursion.
+    
+    fun(n)
+        if n                     o/p: 3,2,1
+            print(n)              
+        return fun(x-1)
+
+
+    fun(n)
+        if n
+            fun(x-1)        o/p: 1,2,3
+            print(n)
+        
+    fun(n)
+        if n
+            print n
+            fun(n-1)            o/p: 3,2,1,1,2,3
+            print n
+    
+    fun(n)
+        if n
+            fun(n-1)        o/p:1,2,1,3,1,2,1
+            print(n)
+            fun(n-1)
