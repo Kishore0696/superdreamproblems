@@ -53,3 +53,14 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
             fun(n-1)        o/p:1,2,1,3,1,2,1
             print(n)
             fun(n-1)
+
+           search and learn 1.quant
+                            2.hfc
+    the binary of a number using
+
+        fun(n){
+            if(n){
+                fun(n/2)
+                fun(n%2)
+            }
+        } 
