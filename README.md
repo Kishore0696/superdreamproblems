@@ -27,9 +27,9 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
     return x*fact(x-1)                              return 1
                                                 return fib(n-1)+fib(n-2)
 
-        tracking recursion:
-         1.use recursion tree
-         2.memory stack is used in recursion.
+        tracking recursion
+         *1.use recursion tree*
+         *2.memory stack is used in recursion.*
     
     fun(n)
         if n                     o/p: 3,2,1
@@ -88,6 +88,6 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
             }
         }
         fun(2,10)
-    this code is binary exponantion it gives the x^n here 2^10
+    this code is *binary exponantion* it gives the x^n here 2^10
 
     ***femma theorem study***
