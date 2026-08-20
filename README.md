@@ -56,7 +56,7 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
 
            search and learn 1.quant
                             2.hfc
-    the binary of a number using
+    the binary of a number using recursion o/p:11001
 
         fun(n){
             if(n){
@@ -64,3 +64,13 @@ logic define an GCD function then use gcd(gcd(gcd(a,b),c),d)
                 fun(n%2)
             }
         } 
+
+    the sum of digits using recursion
+
+        fun(x,n){
+            if(x==0){
+                return 0
+            }
+            return x%n + fun(x/n,n)
+        }
+    
