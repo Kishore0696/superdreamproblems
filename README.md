@@ -127,3 +127,13 @@ important topic
   1.delete the 2 smallest element of an arr and append the diff of them
   2.sort arr using frequency of a element
     
+
+# DAY 2
+
+### arrays
+
+1) find the max of an array bybtilting the sign of adjsent element  
+2) arrange an binary array in ascending order(two pointer)DONE
+3) find equilbrium index of an array(prefix and sufix sum)DONE
+4) 
+
