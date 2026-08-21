@@ -135,5 +135,5 @@ important topic
 1) find the max of an array bybtilting the sign of adjsent element  
 2) arrange an binary array in ascending order(two pointer)DONE
 3) find equilbrium index of an array(prefix and sufix sum)DONE
-4) 
+4) matrix operations matmul,transpose, rotate 90(revers and transpose)
 
