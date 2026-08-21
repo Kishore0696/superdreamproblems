@@ -2,7 +2,7 @@
 daily solved prob from superdream classes
 
 
-day-2
+# DAY 2
 
 1) Pascal's triangle
 
@@ -128,12 +128,20 @@ important topic
   2.sort arr using frequency of a element
     
 
-# DAY 2
+# DAY 3
 
 ### arrays
 
 1) find the max of an array bybtilting the sign of adjsent element  
 2) arrange an binary array in ascending order(two pointer)DONE
 3) find equilbrium index of an array(prefix and sufix sum)DONE
-4) matrix operations matmul,transpose, rotate 90(revers and transpose)
+4) matrix operations matmul,transpose, rotate 90(revers and transpose arr[n-1-j][i])
+5) mat 180 arr[n-1-i][n-1-j]
+
+### pointer
+  
+  scanf("%d",&a[i]) is same as scanf("%d",(a+i))    
+
+  #### strings in c
+    scanf(%[^\n],str) to get stings with white space
 
