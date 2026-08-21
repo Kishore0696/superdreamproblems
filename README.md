@@ -145,3 +145,5 @@ important topic
   #### strings in c
     scanf(%[^\n],str) to get stings with white space
 
+    
+
