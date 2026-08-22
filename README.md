@@ -145,5 +145,74 @@ important topic
   #### strings in c
     scanf(%[^\n],str) to get stings with white space
 
+# DAY 4
+
+## dynamic programming  
+  
+  malloc():
+    by default malloc only returns void so we use type cast thatis (int*)
+
+    int a;          int* p;
+    int *p;         p=(int*)malloc(size(int));    here the address has no name
+    p=&a;                                           so we can only indirectly assign data by p=10;
+
+
+    memory block allocated by malloc is initialy have 0's but in calloc it has garbage
+
+    we can use realloc to change the size of an array
+            syntax:
+                    realloc(p,n*size(int))
+
+## linked list:
+    each cell has a value and a address pointing to the next node linked with eachother
+
+    we use struct to create a new data type:
+        syntex:
+            struct node{
+                int val;
+                struct node* next;
+            };
+                ^
+            this is static
+        now we want to create a dynamic node: 
+
+            syntax:
+                struct node* n1;
+                n1=(struct node*)malloc(sizeof(struct node));
+
+    problems:
+        linked list traversal:(can travers in only one direction)
+
+            void displaylist(struct node* head){
+                if (head==null) return;
+                struct node* temp=head;
+                while(temp!=head){
+                    printf("%d",temp->val);
+                    temp=temp->next;
+                }
+            }
+        
+        using recursion:
+            void displaylist(struct node* head){
+                if(head){
+                    printf("%d",head->next);  if u change the order of print and display it will print the list in revers order
+                    displaylist(head->next)
+                }
+            }
     
 
+    inserting data at begning and end:
+
+        struct node* insertatbegining(struct node* head, int x){
+            struct node* newnode;
+            newnode=(struct node*)malloc(sizeof(struct node));
+            newnode->val=x;
+            newnode->next=null;
+
+            newnode-> next=head;        (or)  struct node* temp=head;
+            head=newnode;                     while(temp->next!=null){
+            return head;                            temp=temp->next;
+        }                                     }
+                                              temp->next=newnode;
+                                              return head;
+                                              
