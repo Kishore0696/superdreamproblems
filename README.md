@@ -295,3 +295,34 @@ cycle of a linked list(fast and slow pointer):
         find wether the linked list is a cycle  
         length of the cycle  
         starting of the cycle  
+
+## circular linkedlist:
+
+        struct node* circularlkist(*tail){
+            struct node* newnode=(int*)malloc(size(int));
+            newnode->=tail->next;
+            tail->next=newnode;
+        }
+
+## doubly linked list:
+    defination:
+
+        struct dllnode{
+            struct dllnode* prev;
+            int val;
+            struct dllnode next;
+        };
+
+    add new node:
+            
+        newnode=(dllnode*)malloc(size(dllnode));
+        newnode->val=x;
+        newnode->prev=null;
+        newnode->next=null;
+
+        then:
+
+            newnode->next=head;
+            head->prev=newnode;
+            head=newnode;
+
