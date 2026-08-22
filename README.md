@@ -180,7 +180,7 @@ important topic
                 struct node* n1;
                 n1=(struct node*)malloc(sizeof(struct node));
 
-    problems:
+problems:  
         linked list traversal:(can travers in only one direction)
 
             void displaylist(struct node* head){
@@ -192,7 +192,8 @@ important topic
                 }
             }
         
-        using recursion:
+using recursion:
+             
             void displaylist(struct node* head){
                 if(head){
                     printf("%d",head->next);  if u change the order of print and display it will print the list in revers order
@@ -201,7 +202,7 @@ important topic
             }
     
 
-    inserting data at begning and end:
+inserting data at begning and end:
 
         struct node* insertatbegining(struct node* head, int x){
             struct node* newnode;
@@ -215,4 +216,82 @@ important topic
         }                                     }
                                               temp->next=newnode;
                                               return head;
-                                              
+insert data at required pos:  
+        refer the photo.
+    
+inserting at middle use fast pointer and slow pointer method:
+
+            int middle node(struct node* head){
+                struct node* fp=head;
+                struct node* sp=head;
+                while(fp!=NULL && fp->!NULL){
+                    fp=fp->next->next;
+                    sp=sp->next;
+                }
+                return sp->val;
+            }
+
+deleting a node in an linked list:
+
+        logic:(it is a function)
+            if(!head){
+                return NULL;
+            }
+            struct node* temp=head;
+            head=head->next;
+            temp->next=NULL;
+            free(temp);
+            return head;
+
+deleting at end:
+
+        struct node* deleteatend(struct node* head){
+            if(!head){
+                return NULL;
+            }
+            if(!head->next){
+                free(head);
+                return NULL;
+            }
+            struct node* temp=head;
+            while(temp->next->next!=null){
+                temp=temp->next;
+            }
+            struct node* last=temp->next;
+            temp->next=NULL;
+            free(last0);
+            return head;
+        }
+
+delete nth node:
+        do by yourself.
+
+delete middle node:
+
+        struct node* fp=sp->next;
+        sp->next=fp->next;
+        fp->next=NULL;
+        free(fp);
+        return head;
+    
+reverse a linked list:
+
+        node* revers(node* head){
+            if(!head){
+                return null;
+            }
+            node* cur=head;
+            node* prev=NULL;
+            node* fwd;
+            while(cur){
+                fwd=cur->next;
+                cur->next=prev;
+                prev=cur;
+                cur=fwd;
+            }
+            return prev;
+        }
+cycle of a linked list(fast and slow pointer):
+        find wether the linked list is a cycle  
+        length of the cycle  
+        starting of the cycle  
