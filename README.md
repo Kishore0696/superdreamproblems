@@ -326,3 +326,34 @@ cycle of a linked list(fast and slow pointer):
             head->prev=newnode;
             head=newnode;
 
+
+# DAY 5
+
+### STACK
+
+    pop(),push(),top or peek or seek(),
+
+
+    infix,postfix,prefix using stack   
+
+    infix         prefix        postfix
+
+    a+b           +ab             ab+
+     
+     a+(b*(c-d)/e*(f-g/h)*i)+j-k  qe
+     abcd-*e/fgh/-*i*+j+k-
+
+
+# DAY6
+
+
+## searching sorting techniques
+        bineary search
+
+# sorting
+    bubble
+    selection
+    insertion
+    quick
+    merg
+    
