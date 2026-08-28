@@ -351,7 +351,9 @@ cycle of a linked list(fast and slow pointer):
         bineary search
 
 # sorting
-    bubble O(n2)
+    bubble O(n2)  classic-704,34,35   modified search space-33,153,852  optimized search-875,1011,410   bsearch in 2d arr-75,240 
+    multitracking by bs-4.
+    
     selection best O(n) worst O(n^2)
     insertion
     quick
