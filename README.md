@@ -351,9 +351,9 @@ cycle of a linked list(fast and slow pointer):
         bineary search
 
 # sorting
-    bubble
-    selection
+    bubble O(n2)
+    selection best O(n) worst O(n^2)
     insertion
     quick
     merg
-    
+
