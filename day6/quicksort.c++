@@ -7,14 +7,10 @@ int partition(int arr[],int n,int l,int h){
     for(int j=l;j<h;j++){
         if(arr[j]<=pivot){
             i++;
-            int temp=arr[i];
-            arr[i]=arr[j];
-            arr[j]=temp;
+            swap(arr[i],arr[j]);
         }
     }
-    int temp1=arr[i+1];
-    arr[i+1]=arr[h];
-    arr[h]=temp1;
+    swap(arr[i+1],arr[h]);
     return i+1;
 }
 
