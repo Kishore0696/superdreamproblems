@@ -359,3 +359,19 @@ cycle of a linked list(fast and slow pointer):
     quick
     merg
 
+
+
+# DAY 7
+
+
+## tree  
+  
+it is a non linear data structure with hirarechy   
+
+* final node is called as leaf node    
+* ode adjacent to root node are parent nodes and multiple of them have sibling relation      
+* depth(node)-how many nodes it has above it  
+* heigth(node)-how many node it has below it  
+* desendent- nodes that are below the parent node  
+* ansistor- which are the parent of the desendent node  
+
