@@ -364,7 +364,7 @@ cycle of a linked list(fast and slow pointer):
 # DAY 7
 
 
-## tree  
+# tree  
   
 it is a non linear data structure with hirarechy   
 
@@ -374,4 +374,63 @@ it is a non linear data structure with hirarechy
 * heigth(node)-how many node it has below it  
 * desendent- nodes that are below the parent node  
 * ansistor- which are the parent of the desendent node  
+
+## types:
+### binary tree-every node has atmost 2 child:
+
+some times the node in the tree will be created by using array in that the formula for left child is **2i+1** rigth child is **2i+2** index here i is the index of the parent node
+
+        program:
+            struct binarytreenode{
+                struct binarytreenode* left;
+                int val;
+                struct binarytreenode* right;
+            }
+            typedef struct binarytreenode treenode;
+        
+    types:
+    * strict binary tree- each node will have either 0 or 2 children 
+    * full binary tree:  
+                1) all leaf must be at same level  
+                2) all internal nodes must be full(should have 2 child)  
+                3) n=2^(h+1)-1 where h is height and given  
+                4) h=log(n+2)-1   
+    * complete binary tree:  
+                1) all leavs should be at h or h-1 level  
+                2) there shouls be no missing level (i.e) in array representation there should not be any missing cells  
+                3)the no.of the complet binary tree is ranges from n=[2^h to 2^(h+1)-1]  
+
+#### traversal(recursion) 
+                          
+                           |-----pre order
+ 1) depth first search-----|-----in order
+                           |-----post order
+ 2) breath first search - level order
+
+#### preorder: (all first visit)
+        void preorder(treenode* root){
+            if(root){
+                printf("%d",root->val);
+                preorder(root->left);
+                preorder(root->right);
+            }
+        }
+
+#### inorder:(all second visit and gives the node in sorted order)
+        void inorder(treenode* root){
+            if(root){
+                inorder(root->left);
+                printf("%d",root-val);
+                inorder(root->right);
+            }
+        }
+
+#### postorder:(all third visit)
+        void postorder(treenode* root){
+            if(root){
+                postorder(root->left);
+                postorder(root->right);
+                printf("%d",root->val);
+            }
+        }
 
