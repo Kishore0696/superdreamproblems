@@ -348,12 +348,10 @@ cycle of a linked list(fast and slow pointer):
 
 
 ## searching sorting techniques
-        bineary search
+        bineary search  classic-704,34,35   modified search space-33,153,852  optimized search-875,1011,410   bsearch in 2d arr-75,240 multitracking by bs-4.
 
 # sorting
-    bubble O(n2)  classic-704,34,35   modified search space-33,153,852  optimized search-875,1011,410   bsearch in 2d arr-75,240 
-    multitracking by bs-4.
-    
+    bubble O(n2)  
     selection best O(n) worst O(n^2)
     insertion
     quick
@@ -434,3 +432,9 @@ some times the node in the tree will be created by using array in that the formu
             }
         }
 
+balancing:
+    balance(node)=node->left - node->right
+    it should range from -1 to 0
+
+    there are totaly 4 imbalance ll rr lr rl
+    
