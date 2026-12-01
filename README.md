@@ -436,5 +436,48 @@ balancing:
     balance(node)=node->left - node->right
     it should range from -1 to 0
 
-    there are totaly 4 imbalance ll rr lr rl
-    
+    there are totaly 4 imbalance ll rr lr rl 
+
+# DAY 9
+
+## dynamic programming 
+
+use previous datas o/p to process future datas o/p
+
+two types:
+* bottom-up DP(tabulation)
+* top-down-dp(memoization)
+
+
+#### eg of bottom-up dp
+
+    int fib(int n){
+    int f[n+1];
+    f[0]=0;
+    f[1]=1;
+    for(int i=0;i< n ; i++){
+        f[i]=f[i-1]+f[i-2];
+    }
+    return f[n];
+    }
+
+## top-down DP(memoization)
+
+* create DP array and add in func call
+
+                vector<int>dp(n+1,-1);
+                cout<<fin(n,dp);
+
+* after base case check the dp if the solution is there are not if there use it if not compute the solution and add it to the dp array
+
+        int fib(int ,vector< int >&){
+            if(dp[n]!=-1)return dp[n];
+            if(n==1 || n==0)return dp[n]=n;
+            else{
+                dp[n]=fib(n-1,dp)+fib(n-2,dp)
+            }
+            return dp[n];
+        }
+
+[for all three approach](https://www.onlinegdb.com/JIznvgeRE8)
+
