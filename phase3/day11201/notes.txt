@@ -1,0 +1,7 @@
+                                              ADVANCED DS(heap and priority queue)
+
+
+problems:
+1. given an array whant to reduce the array to 1 element by doing the following operation find 
+   the ABS of two min element and append it until the end HINT:use min heap priority queue
+   82 5 25 90 1 9 parent=i-1/2 child= i*2+1,i*2+2
