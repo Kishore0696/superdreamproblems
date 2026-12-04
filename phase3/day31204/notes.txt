@@ -1,1 +1,10 @@
                                           prefix sum sliding window and twopointer
+
+
+problem
+1.given an array of n int.Find the sum of elements of this array in a given range for q queries.
+
+
+SLIDING WINDOW:
+
+    
