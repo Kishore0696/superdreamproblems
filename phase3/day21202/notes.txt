@@ -1,0 +1,13 @@
+                                HASHING
+
+problems:
+
+1.running median using priority queue min max heap
+2.merge k sorted list in sorted order
+3.median of two soetrd array
+
+map and unordered map
+
+1.anangram 
+2.panagram
+
