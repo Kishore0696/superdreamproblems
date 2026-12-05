@@ -3,7 +3,8 @@
 
 problem
 1.given an array of n int.Find the sum of elements of this array in a given range for q queries.
-
+2.shoetest sub array with max sum
+3.sub string without repeating character
 
 SLIDING WINDOW:
 

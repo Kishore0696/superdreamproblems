@@ -1,0 +1,27 @@
+
+bit manuplation:
+ rightshift(>>)
+ leftshift(<<) 
+ 1<<n=2^n
+ a<<n=a*2^n
+ a>>n=a/2^n
+
+
+unsigned char range:0-255 after that it will loop to 0 
+
+
+
+ bool setbitornot(int n,int k){
+    if((n>>k)&1){
+        return true;
+    }
+    return false;
+ }
+
+ bool setbitornot(int n,int k){
+    if(n&(1<<k)){
+        return true;
+    }
+    return false;
+ }
+
