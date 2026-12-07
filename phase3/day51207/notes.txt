@@ -1,0 +1,11 @@
+
+problem:
+ 1.given n check wether it is a sum of two squares
+
+
+
+
+                                          BACK TRACKING 2
+
+1. rat travels from 00 to n-1,mp-1
+
