@@ -38,7 +38,8 @@ graph terms:
             degree at every vertex is same
 
         bipartite:
-            no.of edges can be divided into to disjoint set
+            no.of edges can be divided into to disjoint set such that every edge of the graph has its endpoint from each
+            of the subset
 
         connected graph:
             every pair of vertices have an path
