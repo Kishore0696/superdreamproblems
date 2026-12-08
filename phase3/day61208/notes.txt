@@ -1,0 +1,52 @@
+                                            GRAPH THORY
+
+*adj matrix is good when n is lesser like 50 to 20 but when n is larger adj list is the best
+*for insertion and deletion adj matrix is not good as it takes O(n^2)
+
+*always insert the new node in the top for O(1) if at the end O(n)
+
+   adj list
+ 0  1 --> 5->4->2
+ 1  2 --> 4->2->1
+ 2  3 -->2->4
+ 3  4 -->1->2->3
+ 4  5 -->1
+
+graph terms:
+  
+    order of the graph            = the number of vertices in te graph
+    sizeof the graph              = the number of edges in the graph
+    degree of a vertex of a graph = number of edges incident to a vertex
+
+    undirected: unordered pair of vertices
+        represented as {a,b}
+            where {a,b}={b,a}
+
+    directed: order pair of vertices
+        represented as (a,b)
+            where (a,b) != (b,a) unless an directe edge is present betw them
+    
+    there are over 25 types of graph these are some important one:
+
+        simple graph:
+            it contains no loop and no multi edges
+
+        complete graph:
+            every pair of vertices will have a directed edge n(n-1)/2
+
+        regular graph:
+            degree at every vertex is same
+
+        bipartite:
+            no.of edges can be divided into to disjoint set
+
+        connected graph:
+            every pair of vertices have an path
+
+        directed acyclic graph:
+
+        euler graph:
+            degree at every vertex is even
+        
+        hamiltonian graph:
+            should visit avery vertex without any repeation
