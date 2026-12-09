@@ -9,7 +9,25 @@ bit manuplation:
 
 unsigned char range:0-255 after that it will loop to 0 
 
-
+ // Binary -> int
+    int decimal(string s){
+        int res =0;
+        for(int i=0; i < s.length(); i++) {
+            res = res*2 + (s[i]-'0');
+        }
+        return res;
+    }
+ // int -> binary
+  string convert(int num) {
+        if (num == 0) return "0";
+        string binary = "";
+        while (num > 0) {
+            binary = (num%2 == 0 ? "0" : "1") + binary;
+            num /= 2;
+        }
+        return binary;
+    }  
+ 
 
  bool setbitornot(int n,int k){
     if((n>>k)&1){
