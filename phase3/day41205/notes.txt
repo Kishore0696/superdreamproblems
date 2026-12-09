@@ -17,7 +17,7 @@ unsigned char range:0-255 after that it will loop to 0
         }
         return res;
     }
- // int -> binary
+ // int -> binary    
   string convert(int num) {
         if (num == 0) return "0";
         string binary = "";
