@@ -1,3 +1,10 @@
                                                
                                                GRAPH II
                         
+problem: 
+    1.clone a GRAPH
+    2.directed cyclic check
+    3.undirected cyclic check
+    4.dfs bfs 
+
+    
